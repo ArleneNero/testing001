@@ -1,0 +1,66 @@
+{
+  "inv_01.txt": {
+    "invoice_number": "INV-2026-001",
+    "vendor_name": "PT Awan Nusantara",
+    "invoice_date": "2026-05-01",
+    "due_date": "2026-05-15",
+    "total_amount": 1500000.0,
+    "currency": "IDR"
+  },
+  "inv_02.txt": {
+    "invoice_number": "INV-2026-002",
+    "vendor_name": "CV Karya Digital",
+    "invoice_date": "2026-05-03",
+    "due_date": "2026-05-18",
+    "total_amount": 2750000.0,
+    "currency": "IDR"
+  },
+  "inv_03.txt": {
+    "invoice_number": "INV-2026-003",
+    "vendor_name": "Global Cloud Pte Ltd",
+    "invoice_date": "2026-05-05",
+    "due_date": "2026-05-20",
+    "total_amount": 450.0,
+    "currency": "USD"
+  },
+  "inv_04.txt": {
+    "invoice_number": "INV-2026-004",
+    "vendor_name": "PT Logistik Cepat",
+    "invoice_date": "2026-05-07",
+    "due_date": "2026-05-21",
+    "total_amount": 820000.0,
+    "currency": "IDR"
+  },
+  "inv_05.txt": {
+    "invoice_number": "INV-2026-005",
+    "vendor_name": "Studio Desain Merdeka",
+    "invoice_date": "2026-05-09",
+    "due_date": "2026-05-24",
+    "total_amount": 320.0,
+    "currency": "SGD"
+  },
+  "inv_06.txt": {
+    "invoice_number": "INV-2026-006",
+    "vendor_name": "CV Sinar Kertas",
+    "invoice_date": "2026-05-10",
+    "due_date": null,
+    "total_amount": 550000.0,
+    "currency": "IDR"
+  },
+  "inv_07.txt": {
+    "invoice_number": "INV-2026-007",
+    "vendor_name": null,
+    "invoice_date": "2026-05-15",
+    "due_date": "2026-05-30",
+    "total_amount": 1250000.0,
+    "currency": "IDR"
+  },
+  "inv_08.txt": {
+    "invoice_number": "FAK-2026-008",
+    "vendor_name": "Toko Maju Bersama",
+    "invoice_date": "2026-05-20",
+    "due_date": null,
+    "total_amount": 850000.0,
+    "currency": "IDR"
+  }
+}
